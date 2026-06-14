@@ -1,0 +1,23 @@
+{
+    "IsEncrypted": false,
+    "Values": {
+        "AzureWebJobsStorage": "",
+        "FUNCTIONS_WORKER_RUNTIME": "python",
+        "AzureWebJobsFeatureFlags": "EnableWorkerIndexing",
+
+        "SERVICE_BUS_CONNECTION_STRING": "Endpoint=sb://<your-namespace>.servicebus.windows.net/;SharedAccessKeyName=<key-name>;SharedAccessKey=<your-shared-access-key>",
+        "SERVICE_BUS_PAYSLIP_NOTIFICATION_TOPIC": "whatsapppayslipnotification",
+        "SERVICE_BUS_LOGS_TOPIC": "whatsapppaysliplogs",
+
+        "WhatsappId": "<your-whatsapp-business-phone-number-id>",
+        "payslip_template_name": "payslip",
+        "payslip_template_id": "<your-template-id>",
+        "AccessToken": "<your-facebook-graph-api-access-token>",
+
+        "TokenGenerateURL": "https://<your-auth-service>.azurewebsites.net/api/Authenticate/AuthenticateMobileNumber?mobileNo=",
+        "ActionsSubmitURL": "https://<your-payroll-service>.azurewebsites.net/api/WhatsAppPaySlipOptOut?mobNumber=",
+        "FacebookURL": "https://graph.facebook.com/v18.0/<your-whatsapp-business-phone-number-id>/messages",
+
+        "APIKEY": "<your-internal-api-key>"
+    }
+}
